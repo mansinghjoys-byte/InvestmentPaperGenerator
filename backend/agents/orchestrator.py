@@ -6,6 +6,16 @@ from uuid import UUID
 
 from .base_agent import BaseAgent
 from .company_fundamentals_agent import CompanyFundamentalsAgent
+from .market_analysis_agent import MarketAnalysisAgent
+from .competitive_landscape_agent import CompetitiveLandscapeAgent
+from .product_validation_agent import ProductValidationAgent
+from .traction_metrics_agent import TractionMetricsAgent
+from .financial_health_agent import FinancialHealthAgent
+from .team_execution_agent import TeamExecutionAgent
+from .risks_red_flags_agent import RisksRedFlagsAgent
+from .go_to_market_agent import GoToMarketAgent
+from .strategic_industry_agent import StrategicIndustryAgent
+from .exit_potential_agent import ExitPotentialAgent
 from integrations.groq_client import GroqClient
 from integrations.exa_client import ExaClient
 
