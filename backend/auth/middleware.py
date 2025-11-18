@@ -2,8 +2,8 @@ from fastapi import Request, HTTPException, status
 from fastapi.security import HTTPBearer, HTTPAuthorizationCredentials
 from typing import Optional
 import uuid
-from .jwt_handler import verify_access_token
-from ..database.models import UserRole
+from auth.jwt_handler import verify_access_token
+from database.models import UserRole
 
 security = HTTPBearer()
 
