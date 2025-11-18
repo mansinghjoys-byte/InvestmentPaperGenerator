@@ -298,7 +298,7 @@ http://localhost:8001/docs
 Add to `/app/backend/.env`:
 ```
 GROQ_API_KEY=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
-EXA_API_KEY=28a8cf69-fb6d-45db-8c2a-7f832d29aec3
+EXA_API_KEY=investcheck-1
 JWT_SECRET_KEY=<generate-secure-random-string>
 ```
 
