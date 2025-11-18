@@ -42,9 +42,16 @@ class OrchestratorAgent:
         # Initialize all category agents
         self.category_agents = {
             'company_fundamentals': CompanyFundamentalsAgent(),
-            # 'market_analysis': MarketAnalysisAgent(),  # To be implemented
-            # 'competitive_landscape': CompetitiveLandscapeAgent(),  # To be implemented
-            # ... (Other 8 agents to be implemented)
+            'market_analysis': MarketAnalysisAgent(),
+            'competitive_landscape': CompetitiveLandscapeAgent(),
+            'product_validation': ProductValidationAgent(),
+            'traction_metrics': TractionMetricsAgent(),
+            'financial_health': FinancialHealthAgent(),
+            'team_execution': TeamExecutionAgent(),
+            'risks_red_flags': RisksRedFlagsAgent(),
+            'go_to_market': GoToMarketAgent(),
+            'strategic_industry': StrategicIndustryAgent(),
+            'exit_potential': ExitPotentialAgent()
         }
         
         self.parallel_execution = True  # Can be configured
